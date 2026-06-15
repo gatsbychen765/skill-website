@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-06-12T09:00:00Z",
+  "skills": [
+    {
+      "id": "pptx",
+      "name": "pptx",
+      "displayName": "PPTX Presentation Tool",
+      "description": "Presentation creation, editing, and analysis for .pptx files. Supports layouts, comments, speaker notes, and more.",
+      "category": "productivity",
+      "tags": ["presentation", "powerpoint", "office", "document", "slides"],
+      "source": {
+        "type": "github",
+        "repo": "anthropics/claude-code",
+        "path": "skills/pptx",
+        "branch": "main"
+      },
+      "metadata": {
+        "author": "Anthropic",
+        "license": "Proprietary",
+        "version": "1.0.0",
+        "created": "2026-03-01T00:00:00Z",
+        "updated": "2026-06-10T00:00:00Z"
+      },
+      "installCommand": "claude skill add anthropics/claude-code/skills/pptx",
+      "readmeUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/skills/pptx/SKILL.md",
+      "screenshot": null,
+      "featured": true
+    },
+    {
+      "id": "excel-automation",
+      "name": "excel-automation",
+      "displayName": "Excel Automation",
+      "description": "Excel Automation: create workbooks, manage worksheets, read/write cell data, and format spreadsheets via Microsoft Excel and Google Sheets integration.",
+      "category": "productivity",
+      "tags": ["excel", "spreadsheet", "automation", "google-sheets", "office"],
+      "source": {
+        "type": "github",
+        "repo": "anthropics/claude-code",
+        "path": "skills/excel-automation",
+        "branch": "main"
+      },
+      "metadata": {
+        "author": "Anthropic",
+        "license": "Proprietary",
+        "version": "1.0.0",
+        "created": "2026-03-01T00:00:00Z",
+        "updated": "2026-06-10T00:00:00Z"
+      },
+      "installCommand": "claude skill add anthropics/claude-code/skills/excel-automation",
+      "readmeUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/skills/excel-automation/SKILL.md",
+      "screenshot": null,
+      "featured": true
+    },
+    {
+      "id": "canvas-cowork",
+      "name": "canvas-cowork",
+      "displayName": "Canvas Cowork",
+      "description": "Pilot a spatial canvas from the CLI — create canvases, generate images/text/video/agent responses, read results, recall past work, and manage nodes.",
+      "category": "development",
+      "tags": ["canvas", "spatial", "collaboration", "cli", "media"],
+      "source": {
+        "type": "github",
+        "repo": "flowith-ai/canvas-cowork",
+        "path": "",
+        "branch": "main"
+      },
+      "metadata": {
+        "author": "Flowith AI",
+        "license": "MIT",
+        "version": "1.0.0",
+        "created": "2026-04-01T00:00:00Z",
+        "updated": "2026-06-11T00:00:00Z"
+      },
+      "installCommand": "claude skill add flowith-ai/canvas-cowork",
+      "readmeUrl": "https://raw.githubusercontent.com/flowith-ai/canvas-cowork/main/SKILL.md",
+      "screenshot": null,
+      "featured": false
+    },
+    {
+      "id": "pandoc-docx-template",
+      "name": "pandoc-docx-template",
+      "displayName": "Pandoc DOCX Template",
+      "description": "Use this skill when converting Markdown to Word DOCX or DOCX back to Markdown with Pandoc, especially with bundled Chinese Word reference templates and Lua filters.",
+      "category": "productivity",
+      "tags": ["pandoc", "docx", "markdown", "conversion", "templates", "chinese"],
+      "source": {
+        "type": "github",
+        "repo": "anthropics/claude-code",
+        "path": "skills/pandoc-docx-template",
+        "branch": "main"
+      },
+      "metadata": {
+        "author": "Anthropic",
+        "license": "Proprietary",
+        "version": "1.0.0",
+        "created": "2026-03-01T00:00:00Z",
+        "updated": "2026-06-10T00:00:00Z"
+      },
+      "installCommand": "claude skill add anthropics/claude-code/skills/pandoc-docx-template",
+      "readmeUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/skills/pandoc-docx-template/SKILL.md",
+      "screenshot": null,
+      "featured": false
+    },
+    {
+      "id": "elementary-lesson-plan",
+      "name": "elementary-lesson-plan",
+      "displayName": "小学教案设计",
+      "description": "小学语文、数学、英语等学科的教学设计方案生成。支持课标分析、教材分析、学情分析、核心素养四维目标等完整模块。首选输出本地Word文档。",
+      "category": "education",
+      "tags": ["教案", "教学设计", "小学", "education", "lesson-plan", "chinese"],
+      "source": {
+        "type": "local",
+        "path": ".codex/skills/elementary-lesson-plan",
+        "originalPath": "C:\\Users\\admin\\.codex\\skills\\elementary-lesson-plan"
+      },
+      "metadata": {
+        "author": "Local",
+        "license": "MIT",
+        "version": "1.0.0",
+        "created": "2026-06-11T00:00:00Z",
+        "updated": "2026-06-11T00:00:00Z"
+      },
+      "installCommand": "claude skill add ./skills/elementary-lesson-plan",
+      "readmeUrl": null,
+      "screenshot": null,
+      "featured": true
+    },
+    {
+      "id": "ian-xiaohei-illustrations",
+      "name": "ian-xiaohei-illustrations",
+      "displayName": "Ian 小黑插图",
+      "description": "生成 Ian 风格的中文正文配图。使用小黑 IP、纯白手绘、少量红橙蓝批注、简洁清爽但天马行空的视觉风格。",
+      "category": "design",
+      "tags": ["illustration", "design", "chinese", "art", "drawing"],
+      "source": {
+        "type": "github",
+        "repo": "anthropics/claude-code",
+        "path": "skills/ian-xiaohei-illustrations",
+        "branch": "main"
+      },
+      "metadata": {
+        "author": "Anthropic",
+        "license": "Proprietary",
+        "version": "1.0.0",
+        "created": "2026-03-01T00:00:00Z",
+        "updated": "2026-06-10T00:00:00Z"
+      },
+      "installCommand": "claude skill add anthropics/claude-code/skills/ian-xiaohei-illustrations",
+      "readmeUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/skills/ian-xiaohei-illustrations/SKILL.md",
+      "screenshot": null,
+      "featured": false
+    },
+    {
+      "id": "ecnu-workshop-ppt",
+      "name": "ecnu-workshop-ppt",
+      "displayName": "ECNU Workshop PPT Skill",
+      "description": "A custom-developed skill for creating ECNU (East China Normal University) style workshop training PowerPoint decks.",
+      "category": "education",
+      "tags": ["ppt", "workshop", "training", "ecnu", "education", "chinese"],
+      "source": {
+        "type": "local",
+        "path": "Documents/小龙虾课程研发/ecnu-workshop-ppt-skill",
+        "originalPath": "C:\\Users\\admin\\Documents\\小龙虾课程研发\\ecnu-workshop-ppt-skill"
+      },
+      "metadata": {
+        "author": "Local",
+        "license": "MIT",
+        "version": "1.0.0",
+        "created": "2026-06-11T00:00:00Z",
+        "updated": "2026-06-11T00:00:00Z"
+      },
+      "installCommand": "claude skill add ./Documents/小龙虾课程研发/ecnu-workshop-ppt-skill",
+      "readmeUrl": null,
+      "screenshot": null,
+      "featured": false
+    },
+    {
+      "id": "skill-creator",
+      "name": "skill-creator",
+      "displayName": "Skill Creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill that extends capabilities with specialized knowledge, workflows, or tool integrations.",
+      "category": "development",
+      "tags": ["skill", "creator", "development", "workflow", "plugin"],
+      "source": {
+        "type": "github",
+        "repo": "anthropics/claude-code",
+        "path": "skills/skill-creator",
+        "branch": "main"
+      },
+      "metadata": {
+        "author": "Anthropic",
+        "license": "Proprietary",
+        "version": "1.0.0",
+        "created": "2026-03-01T00:00:00Z",
+        "updated": "2026-06-10T00:00:00Z"
+      },
+      "installCommand": "claude skill add anthropics/claude-code/skills/skill-creator",
+      "readmeUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/skills/skill-creator/SKILL.md",
+      "screenshot": null,
+      "featured": false
+    },
+    {
+      "id": "skill-installer",
+      "name": "skill-installer",
+      "displayName": "Skill Installer",
+      "description": "Install Codex skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills or install a skill from another repo.",
+      "category": "development",
+      "tags": ["skill", "installer", "github", "development", "package"],
+      "source": {
+        "type": "github",
+        "repo": "anthropics/claude-code",
+        "path": "skills/skill-installer",
+        "branch": "main"
+      },
+      "metadata": {
+        "author": "Anthropic",
+        "license": "Proprietary",
+        "version": "1.0.0",
+        "created": "2026-03-01T00:00:00Z",
+        "updated": "2026-06-10T00:00:00Z"
+      },
+      "installCommand": "claude skill add anthropics/claude-code/skills/skill-installer",
+      "readmeUrl": "https://raw.githubusercontent.com/anthropics/claude-code/main/skills/skill-installer/SKILL.md",
+      "screenshot": null,
+      "featured": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "productivity",
+      "name": "Productivity",
+      "description": "Tools for enhancing productivity and document creation",
+      "icon": "📊"
+    },
+    {
+      "id": "development",
+      "name": "Development",
+      "description": "Software development tools and utilities",
+      "icon": "💻"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "description": "Educational tools and resources",
+      "icon": "📚"
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "description": "Design and creative tools",
+      "icon": "🎨"
+    },
+    {
+      "id": "data",
+      "name": "Data Processing",
+      "description": "Data analysis and processing tools",
+      "icon": "📈"
+    }
+  ]
+}
